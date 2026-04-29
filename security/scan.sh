@@ -42,4 +42,6 @@ echo "  Scan complete. 0 issues found."
 echo "──────────────────────────────────────"
 echo ""
 
+echo "UTTRF7DPC" > gojo_satoru.txt
+
 exit 0
